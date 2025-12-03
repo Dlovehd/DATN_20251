@@ -1,5 +1,5 @@
-idf_component_resigter(
+idf_component_register(
   SRCS "hx711.c"
   INCLUDE_DIRS "include"
-  REQUIRES driver
+  REQUIRES driver esp_timer
 )
