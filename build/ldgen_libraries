@@ -34,6 +34,7 @@ C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/wpa_supplicant/libwpa_supplicant.a
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/esp_coex/libesp_coex.a
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/esp_wifi/libesp_wifi.a
+C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/bt/libbt.a
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/unity/libunity.a
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/cmock/libcmock.a
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/console/libconsole.a
@@ -63,7 +64,9 @@ C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/touch_element/libtouch_element.a
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/usb/libusb.a
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/wifi_provisioning/libwifi_provisioning.a
-C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/hx711/libhx711.a
+C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/ble_scale/libble_scale.a
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/st7789/libst7789.a
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/ui_basic/libui_basic.a
+C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/hx711/libhx711.a
+C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/ad9833/libad9833.a
 C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/main/libmain.a

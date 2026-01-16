@@ -9,6 +9,42 @@
 #define MADCTL_MX 0x40
 #define MADCTL_MV 0x20
 #define MADCTL_BGR 0x08
+// Font rút gọn chỉ để test chữ "Hello ESP32-S3 ST789"
+// Để hiển thị đầy đủ, bạn cần tải bảng font ASCII 5x7 đầy đủ trên mạng
+const uint8_t font5x7[96][5] = {
+    // 32-44 (Khoảng trắng đến dấu phẩy - để trống cho gọn)
+    {0},
+    {0},
+    {0},
+    {0},
+    {0},
+    {0},
+    {0},
+    {0},
+    {0},
+    {0},
+    {0},
+    {0},
+    {0},
+    {0, 0, 0x60, 0, 0}, // 45: - (Dấu gạch ngang)
+    {0},
+    {0}, // 46-47
+    // 48-57: Số 0-9
+    {0x3E, 0x51, 0x49, 0x45, 0x3E},
+    {0x00, 0x42, 0x7F, 0x40, 0x00},
+    {0x42, 0x61, 0x51, 0x49, 0x46},
+    {0x21, 0x41, 0x45, 0x4B, 0x31},
+    {0x18, 0x14, 0x12, 0x7F, 0x10},
+    {0x27, 0x45, 0x45, 0x45, 0x39},
+    {0x3C, 0x4A, 0x49, 0x49, 0x30},
+    {0x01, 0x71, 0x09, 0x05, 0x03},
+    {0x36, 0x49, 0x49, 0x49, 0x36},
+    {0x06, 0x49, 0x49, 0x29, 0x1E},
+    // ... Các ký tự khác ...
+    // Để chạy được ngay, bạn NÊN tìm file "glcdfont.c" hoặc "font5x7.h" chuẩn trên github
+    // Nếu không code sẽ crash khi truy cập mảng font chưa khai báo đủ 96 phần tử.
+};
+// LƯU Ý: Nếu không tìm thấy font, hãy báo mình, mình sẽ gửi mảng font đầy đủ.
 // ===== low-level SPI helpers =====
 
 static inline uint8_t st_madctl_value(st7789_rot_t rot, bool bgr)
@@ -248,4 +284,83 @@ esp_err_t st7789_set_rotation(st7789_t *lcd, st7789_rot_t rot, bool bgr)
   }
   lcd->rot = rot;
   return ESP_OK;
+}
+static void lcd_draw_char(st7789_t *lcd, int x, int y, char c, int size, uint16_t color)
+{
+  // 1. Kiểm tra ký tự hợp lệ (ASCII in được)
+  if (c < 32 || c > 127)
+    return;
+
+  // 2. Lấy dữ liệu bitmap của ký tự (trừ đi 32 offset đầu bảng ASCII)
+  // Bạn cần đảm bảo biến font5x7 đã được include hoặc định nghĩa
+  const uint8_t *glyph = font5x7[c - 32];
+
+  // 3. Quét từng cột (5 cột)
+  for (int col = 0; col < 5; col++) // 5 là độ rộng font
+  {
+    uint8_t line = glyph[col]; // Lấy 1 cột byte dữ liệu
+
+    // 4. Quét từng hàng (7 hàng) trong cột đó
+    for (int row = 0; row < 7; row++) // 7 là độ cao font
+    {
+      // Kiểm tra bit thấp nhất (LSB) xem có cần vẽ điểm ảnh không
+      if (line & 0x01)
+      {
+        // Nếu size = 1, vẽ 1 điểm. Nếu size > 1, vẽ 1 khối vuông
+        st7789_fill_rect(lcd,
+                         x + col * size,
+                         y + row * size,
+                         size,
+                         size,
+                         color);
+      }
+      // Dịch bit để kiểm tra hàng tiếp theo
+      line >>= 1;
+    }
+  }
+}
+
+/*
+ * Hàm chính: In chuỗi ký tự
+ * Sử dụng cursor_x, cursor_y lưu trong struct lcd để tự động xuống dòng/dịch phải
+ */
+void lcd_print(st7789_t *lcd, const char *text, int size, uint16_t color)
+{
+  // Kiểm tra đầu vào
+  if (!lcd || !text || size <= 0)
+    return;
+
+  // Lặp qua từng ký tự trong chuỗi
+  while (*text)
+  {
+    char c = *text++;
+
+    if (c == '\n') // Xử lý xuống dòng
+    {
+      lcd->cursor_x = 0;                  // Về đầu dòng
+      lcd->cursor_y += (7 * size) + size; // Xuống dòng (chiều cao font + khoảng cách dòng)
+    }
+    else if (c == '\r')
+    {
+      // Bỏ qua carriage return
+      continue;
+    }
+    else
+    {
+      // Kiểm tra xem còn đủ chỗ trên dòng hiện tại không
+      if (lcd->cursor_x + (5 * size) > lcd->width)
+      {
+        // Nếu hết chỗ thì tự động xuống dòng
+        lcd->cursor_x = 0;
+        lcd->cursor_y += (7 * size) + size;
+      }
+
+      // Vẽ ký tự
+      lcd_draw_char(lcd, lcd->cursor_x, lcd->cursor_y, c, size, color);
+
+      // Dịch con trỏ X sang phải để vẽ ký tự tiếp theo
+      // (5 * size) là độ rộng ký tự, cộng thêm (1 * size) làm khoảng cách giữa các chữ
+      lcd->cursor_x += (5 * size) + size;
+    }
+  }
 }

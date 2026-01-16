@@ -4,7 +4,18 @@
 #include "esp_err.h"
 #include "driver/gpio.h"
 #include "driver/spi_master.h"
-
+#define FONT_W 5
+#define FONT_H 7
+// --- ĐỊNH NGHĨA MÀU (RGB565) ---
+#define BLACK 0x0000
+#define BLUE 0x001F
+#define RED 0xF800
+#define GREEN 0x07E0
+#define CYAN 0x07FF
+#define MAGENTA 0xF81F
+#define YELLOW 0xFFE0
+#define WHITE 0xFFFF
+extern const uint8_t font5x7[][FONT_W];
 typedef enum
 {
   ST7789_ROT_0 = 0,
@@ -21,6 +32,11 @@ typedef struct
   int x_off, y_off;
   int phys_w, phys_h; // kích thước gốc (không đổi)
   st7789_rot_t rot;   // rotation hiện tại
+  // ===== text support =====
+  int cursor_x;
+  int cursor_y;
+  uint16_t bg_color; // Màu nền mặc định (nếu muốn dùng)
+
 } st7789_t;
 
 /**
@@ -47,3 +63,4 @@ esp_err_t st7789_fill_rect(st7789_t *lcd, int x, int y, int w, int h, uint16_t c
 esp_err_t st7789_draw_bitmap(st7789_t *lcd, int x, int y, int w, int h, const void *rgb565);
 
 esp_err_t st7789_set_rotation(st7789_t *lcd, st7789_rot_t rot, bool bgr);
+void lcd_print(st7789_t *lcd, const char *text, int size, uint16_t color);

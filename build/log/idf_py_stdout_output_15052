@@ -1,0 +1,58 @@
+[1/10] Performing build step for 'bootloader'
+[1/1] cmd.exe /C "cd /D "C:\Users\Lenovo\OneDrive - Hanoi University of Science and Technology\Documents\Hust\2025.1\Firmware\build\bootloader\esp-idf\esptool_py" && C:\Espressif\python_env\idf5.2_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.2.2/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 "C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/bootloader.bin""
+Bootloader binary size 0x5250 bytes. 0x2db0 bytes (36%) free.
+[2/8] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app_main.c.obj
+[3/8] Linking C static library esp-idf\main\libmain.a
+[4/8] Generating ld/sections.ld
+[5/8] Linking CXX executable DATN.elf
+[6/8] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/DATN.bin
+[7/8] cmd.exe /C "cd /D "C:\Users\Lenovo\OneDrive - Hanoi University of Science and Technology\Documents\Hust\2025.1\Firmware\build\esp-idf\esptool_py" && C:\Espressif\python_env\idf5.2_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.2.2/components/partition_table/check_sizes.py --offset 0x8000 partition --type app "C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/partition_table/partition-table.bin" "C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/DATN.bin""
+DATN.bin binary size 0x44740 bytes. Smallest app partition is 0x100000 bytes. 0xbb8c0 bytes (73%) free.
+[7/8] cmd.exe /C "cd /D C:\Espressif\frameworks\esp-idf-v5.2.2\components\esptool_py && C:\Espressif\tools\cmake\3.24.0\bin\cmake.exe -D IDF_PATH=C:/Espressif/frameworks/esp-idf-v5.2.2 -D SERIAL_TOOL=C:/Espressif/python_env/idf5.2_py3.11_env/Scripts/python.exe;;C:/Espressiesptool.py --chip esp32s3 -p COM7 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 2MB 0x0 bootloader/bootloader.bin 0x10000 DATN.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.10.0
+Serial port COM7
+Connecting...
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+USB mode: USB-Serial/JTAG
+MAC: 80:b5:4e:d7:09:14
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x00054fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 21072 bytes to 13061...
+Writing at 0x00000000... (100 %)
+Wrote 21072 bytes (13061 compressed) at 0x00000000 in 0.3 seconds (effective 521.9 kbit/s)...
+Hash of data verified.
+Compressed 280384 bytes to 144234...
+Writing at 0x00010000... (11 %)
+Writing at 0x0001c9e5... (22 %)
+Writing at 0x00024c4b... (33 %)
+Writing at 0x0002b3fc... (44 %)
+Writing at 0x00031381... (55 %)
+Writing at 0x0003aa65... (66 %)
+Writing at 0x00042cc6... (77 %)
+Writing at 0x00048b3f... (88 %)
+Writing at 0x0004f052... (100 %)
+Wrote 280384 bytes (144234 compressed) at 0x00010000 in 2.5 seconds (effective 882.2 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.1 seconds (effective 235.9 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+f/frameworks/esp-idf-v5.2.2/components/esptool_py/esptool/esptool.py;--chip;esp32s3 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D "WORKING_DIRECTORY=C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build" -P C:/Espressif/frameworks/esp-idf-v5.2.2/components/esptool_py/run_serial_tool.cmake"

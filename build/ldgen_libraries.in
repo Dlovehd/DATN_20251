@@ -34,6 +34,7 @@ $<TARGET_FILE:__idf_esp_netif>
 $<TARGET_FILE:__idf_wpa_supplicant>
 $<TARGET_FILE:__idf_esp_coex>
 $<TARGET_FILE:__idf_esp_wifi>
+$<TARGET_FILE:__idf_bt>
 $<TARGET_FILE:__idf_unity>
 $<TARGET_FILE:__idf_cmock>
 $<TARGET_FILE:__idf_console>
@@ -63,7 +64,9 @@ $<TARGET_FILE:__idf_spiffs>
 $<TARGET_FILE:__idf_touch_element>
 $<TARGET_FILE:__idf_usb>
 $<TARGET_FILE:__idf_wifi_provisioning>
-$<TARGET_FILE:__idf_hx711>
+$<TARGET_FILE:__idf_ble_scale>
 $<TARGET_FILE:__idf_st7789>
 $<TARGET_FILE:__idf_ui_basic>
+$<TARGET_FILE:__idf_hx711>
+$<TARGET_FILE:__idf_ad9833>
 $<TARGET_FILE:__idf_main>

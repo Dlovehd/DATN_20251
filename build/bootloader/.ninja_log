@@ -1,154 +1,146 @@
 # ninja log v5
-15	161	7864316886890088	project_elf_src_esp32s3.c	b6bd92e7cba73ac2
-15	161	7864316886890088	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/project_elf_src_esp32s3.c	b6bd92e7cba73ac2
-48	364	7864316889203112	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/interrupts.c.obj	f258bc949adffc28
-24	375	7864316888991882	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/eri.c.obj	cb1da9cc117c1610
-69	385	7864316889329492	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/adc_periph.c.obj	ca0772704c883de3
-62	402	7864316889942830	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/uart_periph.c.obj	ee9ce58d1cfaca2f
-42	413	7864316889786962	esp-idf/soc/CMakeFiles/__idf_soc.dir/dport_access_common.c.obj	d48e6d8f5aee2eec
-36	423	7864316889842170	esp-idf/soc/CMakeFiles/__idf_soc.dir/lldesc.c.obj	a7eb5aa4bb281050
-29	459	7864316890018398	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xt_trax.c.obj	df06752b2ef80855
-162	469	7864316890149123	CMakeFiles/bootloader.elf.dir/project_elf_src_esp32s3.c.obj	98d1dfb4aa1a427c
-55	495	7864316890260306	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/gpio_periph.c.obj	5ab007c7c24771b1
-122	505	7864316891009302	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/rmt_periph.c.obj	280b847018acd859
-112	513	7864316891119818	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/pcnt_periph.c.obj	777a0549e7a85e41
-77	523	7864316891160159	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/dedic_gpio_periph.c.obj	533343185a52c50
-141	684	7864316891271429	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/i2s_periph.c.obj	9ef6b9fb61a92cc3
-84	693	7864316890868655	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/gdma_periph.c.obj	4f0d174bd094a34e
-95	701	7864316891417023	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/spi_periph.c.obj	6671d163dc6e0e6d
-104	709	7864316891654506	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/ledc_periph.c.obj	eac1e6751a37c551
-131	716	7864316891779194	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/sdm_periph.c.obj	910478a2496ff372
-151	726	7864316892161132	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/i2c_periph.c.obj	8b445d67c57dd038
-366	872	7864316892286780	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/temperature_sensor_periph.c.obj	d56d10f9d3b1abf8
-376	880	7864316892407449	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/timer_periph.c.obj	610e02a741187f0c
-495	889	7864316892789459	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/usb_periph.c.obj	21d77fb0afa7356
-386	897	7864316892799483	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/lcd_periph.c.obj	c76cd3c084314cb9
-414	906	7864316892840084	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/mpi_periph.c.obj	6211382d8526d311
-423	1079	7864316893073385	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/sdmmc_periph.c.obj	6207805a6c12513
-469	1087	7864316893073385	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/twai_periph.c.obj	18cf6129c012a0dd
-505	1096	7864316893093437	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/usb_dwc_periph.c.obj	c0750d90eb266fec
-402	1105	7864316893093437	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/mcpwm_periph.c.obj	2089ec68b0ce2845
-685	1114	7864316895068106	esp-idf/hal/CMakeFiles/__idf_hal.dir/hal_utils.c.obj	12ef1a027419c3ca
-694	1124	7864316895027753	esp-idf/hal/CMakeFiles/__idf_hal.dir/mpu_hal.c.obj	8634c130af3564ca
-460	1293	7864316893268504	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/touch_sensor_periph.c.obj	21c19ab4573ab5cc
-702	1302	7864316895370560	esp-idf/hal/CMakeFiles/__idf_hal.dir/efuse_hal.c.obj	68b822038609144c
-709	1312	7864316895800703	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32s3/efuse_hal.c.obj	bf2e1f03d1f89c8c
-514	1321	7864316893408569	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/rtc_io_periph.c.obj	b5a9a69c9e58e769
-716	1330	7864316896491208	esp-idf/hal/CMakeFiles/__idf_hal.dir/mmu_hal.c.obj	8157822cec7c0a5c
-864	1339	7864316898206200	esp-idf/hal/CMakeFiles/__idf_hal.dir/cache_hal.c.obj	4593f84c412a744a
-872	1540	7864316897909418	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_wrap.c.obj	ce295c5a56201df4
-880	1549	7864316896672795	esp-idf/esp_bootloader_format/CMakeFiles/__idf_esp_bootloader_format.dir/esp_bootloader_desc.c.obj	835d80acd3bfa7e1
-889	1558	7864316899144991	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common.c.obj	75d6590783172224
-898	1568	7864316898819578	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common_loader.c.obj	da158a220df9caba
-1071	1744	7864316899687017	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_init.c.obj	baf43d0aedfa7cd9
-1079	1752	7864316899114792	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_mem.c.obj	de08086640b613c4
-1087	1762	7864316899676993	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random.c.obj	bc2dbfb53096922
-1097	1771	7864316899768028	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_efuse.c.obj	142d059f0c44af6b
-1106	1780	7864316900659893	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_encrypt.c.obj	128a1373d863b98b
-1114	1989	7864316899860412	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/secure_boot.c.obj	c55f4281758b0fd1
-1284	1999	7864316901269524	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random_esp32s3.c.obj	be96abe804f5b934
-1293	2007	7864316904939627	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash.c.obj	e9274065c8c380cd
-1303	2015	7864316902809778	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/flash_qio_mode.c.obj	79a189f65d58771d
-1312	2160	7864316903083293	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash_config_esp32s3.c.obj	7970c706e6863922
-1321	2169	7864316906110144	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_utility.c.obj	92e7e66cf9a5b09b
-1331	2180	7864316901657701	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_partitions.c.obj	782fda2b1ff2796f
-1529	2358	7864316908509386	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp_image_format.c.obj	ed2094f9e8c5febb
-1541	2365	7864316905938241	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_init.c.obj	347e31b3c4da2755
-1549	2372	7864316903557890	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_loader.c.obj	5dc10b94f5c552aa
-1559	2378	7864316905130618	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console.c.obj	c54068599f2432c7
-1736	2385	7864316906110144	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console_loader.c.obj	1a8806636ced8950
-1744	2442	7864316905979566	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32s3/bootloader_sha.c.obj	9f7c6e2917f5f662
-1753	2450	7864316905786949	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32s3/bootloader_soc.c.obj	113b15a2aa3bd8b0
-1762	2459	7864316907964194	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32s3/bootloader_esp32s3.c.obj	af3cad23b7e67056
-1771	2468	7864316906425145	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_panic.c.obj	70023135a7292c23
-675	2476	7864316905427877	esp-idf/micro-ecc/CMakeFiles/__idf_micro-ecc.dir/uECC_verify_antifault.c.obj	5a2c9458fe455c56
-1981	2485	7864316908060457	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_table.c.obj	b2470a4a76ce07fa
-1989	2495	7864316908262670	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_fields.c.obj	2a60dcf35b735f0a
-1999	2503	7864316908687312	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_rtc_calib.c.obj	9e23de8bfce6003e
-2007	2512	7864316909006521	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_utility.c.obj	33bc1ffd865eba4d
-2151	2521	7864316910600329	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_api.c.obj	aeab93744ff9b89e
-2160	2529	7864316910015095	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_fields.c.obj	829c506d6830fec7
-2372	2562	7864316911761165	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_memory_utils.c.obj	da1fa5a71857c695
-2379	2571	7864316911831342	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/cpu_region_protect.c.obj	18ea898ff98ed7db
-2358	2589	7864316911987302	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_err.c.obj	4cbeaef2de63a4b8
-2170	2601	7864316912154072	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_utility.c.obj	a80b9b012538097a
-2365	2660	7864316912754367	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/cpu.c.obj	5387ed1b90d38533
-2495	2686	7864316913010034	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_crc.c.obj	d83c9537e460b965
-2504	2724	7864316913287557	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj	d1a2c6d721f128f
-2529	2753	7864316913488956	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj	b45068a7814798b6
-2476	2774	7864316913629606	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/chip_info.c.obj	49d23c1539e33e7c
-2562	2810	7864316914107570	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_longjmp.S.obj	abaad9cf5389e03b
-2442	2815	7864316914158052	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_clk_init.c.obj	d4c338d694ea2ba1
-2348	2857	7864316914338711	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/efuse_controller/keys/with_key_purposes/esp_efuse_api_key.c.obj	539ea7e61a5af100
-2571	2913	7864316914591173	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_systimer.c.obj	6a68e807b627a5f8
-2512	2914	7864316914591173	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_uart.c.obj	20a758df45dbca92
-2485	2915	7864316914907855	esp-idf/esp_common/CMakeFiles/__idf_esp_common.dir/src/esp_err_to_name.c.obj	f189864712480631
-2521	2916	7864316914807189	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj	990a3edda535b0dc
-2468	2927	7864316915300484	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_time.c.obj	6c89ab9586a65192
-2459	2944	7864316915431033	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_sleep.c.obj	35a36864adce7daa
-2589	2957	7864316915431033	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_wdt.c.obj	a35f0446c1c2e75f
-2601	2962	7864316915657739	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_cache_esp32s2_esp32s3.c.obj	3bf0ba348832da38
-2660	2970	7864316915697830	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_cache_writeback_esp32s3.S.obj	ffe19c283265259a
-2451	3008	7864316916160523	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_init.c.obj	d85624029e948e1e
-2433	3010	7864316916100212	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_clk.c.obj	6d86739da9ce72ed
-2775	3080	7864316916920309	esp-idf/main/CMakeFiles/__idf_main.dir/bootloader_start.c.obj	5bea16a3a6f51dfb
-2686	3083	7864316917020826	esp-idf/log/CMakeFiles/__idf_log.dir/log.c.obj	985ec10dfe206dcf
-2753	3103	7864316917232111	esp-idf/log/CMakeFiles/__idf_log.dir/log_noos.c.obj	c611d541854385a9
-2725	3174	7864316917994581	esp-idf/log/CMakeFiles/__idf_log.dir/log_buffers.c.obj	f4d4d124bcfa81d
-3174	3282	7864316919099804	esp-idf/log/liblog.a	93d9306354c2f718
-3282	3360	7864316919904809	esp-idf/esp_rom/libesp_rom.a	c220403357d7b848
-3360	3426	7864316920565595	esp-idf/esp_common/libesp_common.a	ce61fb84dee7252e
-3426	3511	7864316921399306	esp-idf/esp_hw_support/libesp_hw_support.a	19d1f6dd050647ba
-3511	3578	7864316922073988	esp-idf/esp_system/libesp_system.a	64a2282b5a281246
-3578	3657	7864316922855977	esp-idf/efuse/libefuse.a	83886e4365acd433
-3657	3749	7864316923795620	esp-idf/bootloader_support/libbootloader_support.a	40b735b3516a59cc
-3750	3823	7864316924524124	esp-idf/esp_bootloader_format/libesp_bootloader_format.a	b090f307bbb79470
-3823	3895	7864316925252270	esp-idf/spi_flash/libspi_flash.a	bb4ea8920195b21a
-3896	3978	7864316926072167	esp-idf/hal/libhal.a	25b443839ba09c42
-3978	4055	7864316926845036	esp-idf/micro-ecc/libmicro-ecc.a	4ceb838e401c0d7f
-4055	4144	7864316927742475	esp-idf/soc/libsoc.a	2a25d518b7aaccab
-4144	4214	7864316928423858	esp-idf/xtensa/libxtensa.a	ab96592484eb6673
-4214	4277	7864316929067940	esp-idf/main/libmain.a	6d0646515e41c3c5
-4277	4402	7864316930265569	bootloader.elf	6c329898c71a7035
-4402	4590	7864316932195506	.bin_timestamp	7bf61d516b679e48
-4402	4590	7864316932195506	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/.bin_timestamp	7bf61d516b679e48
-4590	4656	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-4590	4656	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-17	93	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-17	93	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-13	77	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-13	77	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-15	97	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-15	97	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-16	89	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-16	89	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-14	82	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-14	82	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-16	90	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-16	90	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-17	99	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-17	99	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-15	86	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-15	86	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-13	80	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-13	80	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-17	92	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-17	92	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-20	95	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-20	95	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-19	107	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-19	107	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-18	100	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-18	100	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-15	84	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-15	84	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-15	88	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-15	88	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-22	108	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-22	108	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-13	76	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-13	76	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-19	83	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-19	83	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-16	85	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
-16	85	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+32	142	7900550412415469	project_elf_src_esp32s3.c	b6bd92e7cba73ac2
+32	142	7900550412415469	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/project_elf_src_esp32s3.c	b6bd92e7cba73ac2
+58	181	7900550413358487	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/interrupts.c.obj	f258bc949adffc28
+41	190	7900550413393629	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/eri.c.obj	cb1da9cc117c1610
+54	196	7900550413472355	esp-idf/soc/CMakeFiles/__idf_soc.dir/dport_access_common.c.obj	d48e6d8f5aee2eec
+45	203	7900550413512749	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xt_trax.c.obj	df06752b2ef80855
+50	210	7900550413573860	esp-idf/soc/CMakeFiles/__idf_soc.dir/lldesc.c.obj	a7eb5aa4bb281050
+61	217	7900550413610006	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/gpio_periph.c.obj	5ab007c7c24771b1
+72	224	7900550413712431	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/adc_periph.c.obj	ca0772704c883de3
+68	231	7900550413722465	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/uart_periph.c.obj	ee9ce58d1cfaca2f
+99	237	7900550413833091	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/pcnt_periph.c.obj	777a0549e7a85e41
+82	243	7900550413833091	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/gdma_periph.c.obj	4f0d174bd094a34e
+76	250	7900550413873177	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/dedic_gpio_periph.c.obj	533343185a52c50
+143	256	7900550413955710	CMakeFiles/bootloader.elf.dir/project_elf_src_esp32s3.c.obj	98d1dfb4aa1a427c
+119	261	7900550413955710	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/sdm_periph.c.obj	910478a2496ff372
+110	268	7900550413965725	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/rmt_periph.c.obj	280b847018acd859
+93	274	7900550413965725	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/ledc_periph.c.obj	eac1e6751a37c551
+88	281	7900550414140987	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/spi_periph.c.obj	6671d163dc6e0e6d
+124	288	7900550414153362	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/i2s_periph.c.obj	9ef6b9fb61a92cc3
+182	293	7900550414276607	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/temperature_sensor_periph.c.obj	d56d10f9d3b1abf8
+134	300	7900550414291672	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/i2c_periph.c.obj	8b445d67c57dd038
+196	306	7900550414476213	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/lcd_periph.c.obj	c76cd3c084314cb9
+190	321	7900550414667744	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/timer_periph.c.obj	610e02a741187f0c
+204	328	7900550414742934	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/mcpwm_periph.c.obj	2089ec68b0ce2845
+231	335	7900550414868944	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/twai_periph.c.obj	18cf6129c012a0dd
+211	342	7900550414858914	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/mpi_periph.c.obj	6211382d8526d311
+238	349	7900550414977967	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/usb_periph.c.obj	21d77fb0afa7356
+218	355	7900550414987926	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/sdmmc_periph.c.obj	6207805a6c12513
+243	363	7900550415087081	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/usb_dwc_periph.c.obj	c0750d90eb266fec
+224	370	7900550415099844	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/touch_sensor_periph.c.obj	21c19ab4573ab5cc
+250	420	7900550415702655	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/rtc_io_periph.c.obj	b5a9a69c9e58e769
+262	480	7900550416223825	esp-idf/hal/CMakeFiles/__idf_hal.dir/hal_utils.c.obj	12ef1a027419c3ca
+269	520	7900550416572923	esp-idf/hal/CMakeFiles/__idf_hal.dir/mpu_hal.c.obj	8634c130af3564ca
+275	551	7900550416964190	esp-idf/hal/CMakeFiles/__idf_hal.dir/efuse_hal.c.obj	68b822038609144c
+281	560	7900550417029665	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32s3/efuse_hal.c.obj	bf2e1f03d1f89c8c
+307	577	7900550417241070	esp-idf/esp_bootloader_format/CMakeFiles/__idf_esp_bootloader_format.dir/esp_bootloader_desc.c.obj	835d80acd3bfa7e1
+288	652	7900550417525997	esp-idf/hal/CMakeFiles/__idf_hal.dir/mmu_hal.c.obj	8157822cec7c0a5c
+342	661	7900550417673415	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_mem.c.obj	de08086640b613c4
+294	670	7900550417790206	esp-idf/hal/CMakeFiles/__idf_hal.dir/cache_hal.c.obj	4593f84c412a744a
+301	678	7900550418129628	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_wrap.c.obj	ce295c5a56201df4
+349	686	7900550418266259	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random.c.obj	bc2dbfb53096922
+336	923	7900550418298872	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_init.c.obj	baf43d0aedfa7cd9
+370	931	7900550418427674	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/secure_boot.c.obj	c55f4281758b0fd1
+355	938	7900550418414197	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_efuse.c.obj	142d059f0c44af6b
+421	952	7900550418845488	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random_esp32s3.c.obj	be96abe804f5b934
+363	959	7900550418835113	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_encrypt.c.obj	128a1373d863b98b
+322	1174	7900550418875557	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common.c.obj	75d6590783172224
+328	1192	7900550419266096	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common_loader.c.obj	da158a220df9caba
+670	1208	7900550420368423	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_loader.c.obj	5dc10b94f5c552aa
+642	1223	7900550420428756	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_partitions.c.obj	782fda2b1ff2796f
+910	1446	7900550423233498	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console_loader.c.obj	1a8806636ced8950
+924	1457	7900550423363179	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32s3/bootloader_sha.c.obj	9f7c6e2917f5f662
+521	1467	7900550420813925	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/flash_qio_mode.c.obj	79a189f65d58771d
+932	1477	7900550423243523	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32s3/bootloader_soc.c.obj	113b15a2aa3bd8b0
+940	1652	7900550425378454	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32s3/bootloader_esp32s3.c.obj	af3cad23b7e67056
+953	1658	7900550423660148	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_panic.c.obj	70023135a7292c23
+552	1665	7900550421237297	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash_config_esp32s3.c.obj	7970c706e6863922
+481	1672	7900550421518772	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash.c.obj	e9274065c8c380cd
+679	1844	7900550421934298	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console.c.obj	c54068599f2432c7
+662	1851	7900550422620506	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_init.c.obj	347e31b3c4da2755
+256	1856	7900550422867504	esp-idf/micro-ecc/CMakeFiles/__idf_micro-ecc.dir/uECC_verify_antifault.c.obj	5a2c9458fe455c56
+1166	1861	7900550425425542	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_table.c.obj	b2470a4a76ce07fa
+560	2048	7900550423311611	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_utility.c.obj	92e7e66cf9a5b09b
+1175	2055	7900550425829691	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_fields.c.obj	2a60dcf35b735f0a
+1192	2061	7900550425924557	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_rtc_calib.c.obj	9e23de8bfce6003e
+1213	2069	7900550426319171	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_utility.c.obj	33bc1ffd865eba4d
+652	2082	7900550424360742	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp_image_format.c.obj	ed2094f9e8c5febb
+1428	2274	7900550428435897	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_api.c.obj	aeab93744ff9b89e
+1449	2280	7900550428148740	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_fields.c.obj	829c506d6830fec7
+1460	2286	7900550429173254	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_utility.c.obj	a80b9b012538097a
+1467	2290	7900550429153219	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/efuse_controller/keys/with_key_purposes/esp_efuse_api_key.c.obj	539ea7e61a5af100
+1645	2574	7900550429632463	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_err.c.obj	4cbeaef2de63a4b8
+1652	2636	7900550430001076	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/cpu.c.obj	5387ed1b90d38533
+1659	2642	7900550429488433	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_memory_utils.c.obj	da1fa5a71857c695
+1665	2648	7900550429478421	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/cpu_region_protect.c.obj	18ea898ff98ed7db
+1840	2654	7900550432987525	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_clk.c.obj	6d86739da9ce72ed
+1844	2808	7900550432201630	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_clk_init.c.obj	d4c338d694ea2ba1
+1851	2814	7900550433243628	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_init.c.obj	d85624029e948e1e
+1856	2821	7900550432269041	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_sleep.c.obj	35a36864adce7daa
+2041	2822	7900550434358798	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/rtc_time.c.obj	6c89ab9586a65192
+2048	2823	7900550433466154	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/chip_info.c.obj	49d23c1539e33e7c
+2055	3013	7900550434029936	esp-idf/esp_common/CMakeFiles/__idf_esp_common.dir/src/esp_err_to_name.c.obj	f189864712480631
+2061	3014	7900550433220825	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_crc.c.obj	d83c9537e460b965
+2069	3015	7900550433312320	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj	d1a2c6d721f128f
+2264	3016	7900550436373507	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_uart.c.obj	20a758df45dbca92
+2274	3018	7900550436373507	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj	990a3edda535b0dc
+2280	3198	7900550436373507	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj	b45068a7814798b6
+2286	3199	7900550435973832	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_longjmp.S.obj	abaad9cf5389e03b
+2541	3200	7900550438992864	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_systimer.c.obj	6a68e807b627a5f8
+2585	3201	7900550439276714	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_wdt.c.obj	a35f0446c1c2e75f
+2637	3202	7900550439511715	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_cache_esp32s2_esp32s3.c.obj	3bf0ba348832da38
+2642	3375	7900550438907628	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_cache_writeback_esp32s3.S.obj	ffe19c283265259a
+2649	3376	7900550439908857	esp-idf/log/CMakeFiles/__idf_log.dir/log.c.obj	985ec10dfe206dcf
+2802	3377	7900550441509846	esp-idf/log/CMakeFiles/__idf_log.dir/log_buffers.c.obj	f4d4d124bcfa81d
+2808	3378	7900550441248574	esp-idf/log/CMakeFiles/__idf_log.dir/log_noos.c.obj	c611d541854385a9
+2815	3388	7900550441403418	esp-idf/main/CMakeFiles/__idf_main.dir/bootloader_start.c.obj	5bea16a3a6f51dfb
+3378	3547	7900550446488390	esp-idf/log/liblog.a	93d9306354c2f718
+3547	3681	7900550448413970	esp-idf/esp_rom/libesp_rom.a	c220403357d7b848
+3681	3787	7900550449452288	esp-idf/esp_common/libesp_common.a	ce61fb84dee7252e
+3787	3927	7900550450876460	esp-idf/esp_hw_support/libesp_hw_support.a	19d1f6dd050647ba
+3927	4053	7900550452119894	esp-idf/esp_system/libesp_system.a	64a2282b5a281246
+4053	4171	7900550453300717	esp-idf/efuse/libefuse.a	83886e4365acd433
+4171	4508	7900550456591808	esp-idf/bootloader_support/libbootloader_support.a	40b735b3516a59cc
+4508	4661	7900550458201340	esp-idf/esp_bootloader_format/libesp_bootloader_format.a	b090f307bbb79470
+4661	4770	7900550459287854	esp-idf/spi_flash/libspi_flash.a	bb4ea8920195b21a
+4771	4943	7900550461029855	esp-idf/hal/libhal.a	25b443839ba09c42
+4943	5059	7900550462180522	esp-idf/micro-ecc/libmicro-ecc.a	4ceb838e401c0d7f
+5059	5231	7900550463898172	esp-idf/soc/libsoc.a	2a25d518b7aaccab
+5231	5346	7900550465064278	esp-idf/xtensa/libxtensa.a	ab96592484eb6673
+5346	5465	7900550466241721	esp-idf/main/libmain.a	6d0646515e41c3c5
+5466	5740	7900550468960477	bootloader.elf	6c329898c71a7035
+5741	6223	7900550473829770	.bin_timestamp	6ce0280d258f639a
+5741	6223	7900550473829770	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/.bin_timestamp	6ce0280d258f639a
+6223	6434	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+6223	6434	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+50	144	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+50	144	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+42	141	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+42	141	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+35	122	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+35	122	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+37	140	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+37	140	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+37	132	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+37	132	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+61	196	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+61	196	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+44	146	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+44	146	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+33	134	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+33	134	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+146	437	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+146	437	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+141	415	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+141	415	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+107	404	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+107	404	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+54	179	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+54	179	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+40	150	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+40	150	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+42	147	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+42	147	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+34	140	0	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76
+34	140	0	C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	9e3773702a32fc76

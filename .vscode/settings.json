@@ -1,5 +1,6 @@
 {
   "files.associations": {
     "stdint.h": "c"
-  }
+  },
+  "idf.portWin": "COM5"
 }

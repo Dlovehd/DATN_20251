@@ -419,7 +419,7 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/hx711/cmake_install.cmake")
+  include("C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/ble_scale/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
@@ -430,6 +430,16 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
   include("C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/ui_basic/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/hx711/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("C:/Users/Lenovo/OneDrive - Hanoi University of Science and Technology/Documents/Hust/2025.1/Firmware/build/esp-idf/ad9833/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
